@@ -1,0 +1,17 @@
+# Multi-Agent Operations System — .gitignore
+
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Data (generated at runtime)
+data/
+logs/
+outputs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
